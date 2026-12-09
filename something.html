@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>SDIHS — Grade 8 TLE</title>
+<style>
+body { font-family: "Times New Roman", serif; margin: 0; }
+
+/* TOP HEADER */
+.top-header {
+    background: #00703C;
+    color: white;
+    padding: 15px 20px;
+    overflow: hidden;
+}
+
+.logo-right { float: center; }
+.school-left { float: center; }
+.logo-right img { width: 70px; height: 70px; }
+
+/* MAIN MENU — NAKA-PATAYO SA ILALIM NG HEADER */
+.top-nav {
+    background: #00703C;
+    display: flex;
+    flex-wrap: wrap;
+    border-top: 1px solid rgba(255,255,255,0.15);
+}
+.top-nav button {
+    background: transparent;
+    color: white;
+    border: none;
+    padding: 14px 16px;
+    font-size: 15px;
+    cursor: pointer;
+    border-right: 1px solid rgba(255,255,255,0.15);
+}
+.top-nav button:hover { background: #008F4C; }
+
+/* MAIN LAYOUT — Sidebar + Content */
+.wrapper { display: flex; }
+
+/* LEFT SIDEBAR — NAKA-PATAYO */
+.sidebar {
+    width: 180px;
+    background: #E8E8E8;
+    min-height: 500px;
+}
+.sidebar button {
+    display: block;
+    width: 100%;
+    text-align: left;
+    background: transparent;
+    border: none;
+    padding: 14px 18px;
+    font-size: 15px;
+    cursor: pointer;
+    border-bottom: 1px solid #ccc;
+}
+.sidebar button:hover { background: #D8D8D8; }
+
+/* MAIN CONTENT AREA */
+.content {
+    flex: 1;
+    padding: 25px;
+    min-height: 500px;
+    line-height: 1.8;
+}
+.content h2 { color: #00703C; border-bottom: 2px solid #00703C; padding-bottom: 5px; }
+
+/* FOOTER */
+footer {
+    background: #00703C;
+    color: white;
+    text-align: center;
+    padding: 12px;
+    font-size: 14px;
+    clear: both;
+}
+</style>
+</head>
+<body>
+
+<!-- TOP HEADER -->
+<div class="top-header">
+    <div class="school-left">
+        <h3>Santa Domingo Integrated High School</h3>
+        <p>Batang Santo Domingo: Likas na Mabait, Matalino, at Aktibo!</p>
+    </div>
+    <div class="logo-right">
+        <img src="images.jpg" alt="Logo">
+    </div>
+</div>
+
+<!-- MAIN MENU — NAKA-PAHIGA SA TAAS -->
+<div class="top-nav">
+    <button onclick="showHome()">Home</button>
+    <button onclick="showGuide()">Guide</button>
+    <button onclick="showContents()">Contents</button>
+    <button onclick="showInfo()">Information</button>
+    <button onclick="showActivity()">Activity</button>
+    <button onclick="showAssess()">Assessments</button>
+    <button onclick="showEnrich()">Enrichment Activities</button>
+    <button onclick="showAbout()">About Us</button>
+</div>
+
+<div class="wrapper">
+    <!-- LEFT SIDEBAR — NAKA-PATAYO SA KALIWA -->
+    <div class="sidebar">
+        <button onclick="showPerf()">Performance Standard</button>
+        <button onclick="showContentStd()">Content Standard</button>
+        <button onclick="showComp()">Learning Competencies</button>
+        <button onclick="showRef()">References</button>
+    </div>
+
+    <!-- MAIN CONTENT AREA -->
+    <div class="content" id="page">
+        <h1>Grade 8 — TLE Industrial Arts</h1>
+        <h2>Simple Diagnostics and Troubleshooting</h2>
+        <p><strong>Welcome!</strong> Click any button above or on the left to navigate through your lesson.</p>
+        <p>This is your learning module for 3rd Quarter, Week 5. Read each section carefully and enjoy learning!</p>
+    </div>
+</div>
+
+<footer>
+    <p>&copy; 2027 — Santa Domingo Integrated High School</p>
+    <p>Develop by : Jeffrey V. Reformado and</p><p> Jerson Renz D. Jamito</p>
+</footer>
+
+<script>
+function showHome() {
+    document.getElementById("page").innerHTML =
+        '<h2>Welcome to Your Learning Module!</h2>' +
+        '<p>Welcome to Week 5 of Grade 8 TLE — Industrial Arts Services! This learning website was created to help you understand the lesson on Simple Diagnostics and Troubleshooting.</p>' +
+        '<p>Remember: <strong>"Diagnose first — then repair. Do not guess — investigate!"</strong></p>' +
+        '<p>Click the buttons above or on your left to explore each section. Good luck!</p>';
+}
+
+function showGuide() {
+    document.getElementById("page").innerHTML =
+        '<h2>GUIDE CARD</h2>' +
+        '<p><strong>Subject:</strong> Technology and Livelihood Education — Industrial Arts</p>' +
+        '<p><strong>Grade Level:</strong> Grade 8</p>' +
+        '<p><strong>Quarter:</strong> Third Term</p>' +
+        '<p><strong>Week:</strong> Week 5</p>' +
+        '<p><strong>Topic:</strong> Performing Simple Diagnostics and Troubleshooting in Industrial Arts Services</p>' +
+        '<h3>Introduction</h3>' +
+        '<p>We use tools and equipment every day. When something stops working, we need to find the problem first before trying to fix it. This careful process is called diagnostics.</p>' +
+        '<h3>Learning Objectives</h3>' +
+        '<ol>' +
+        '<li>Define diagnostics and explain why it is important;</li>' +
+        '<li>Describe the four steps of the diagnostic process;</li>' +
+        '<li>Identify common symptoms and their possible causes;</li>' +
+        '<li>Use basic diagnostic tools correctly and safely;</li>' +
+        '<li>Follow safety guidelines when inspecting equipment;</li>' +
+        '<li>Apply diagnostic thinking to simple problems at home; and</li>' +
+        '<li>Value systematic problem solving over guessing.</li>' +
+        '</ol>';
+}
+
+function showContents() {
+    document.getElementById("page").innerHTML =
+        '<h2>TABLE OF CONTENTS</h2>' +
+        '<h3>1. INFORMATION</h3>' +
+        '<ul>' +
+        '<li>What is Diagnostics?</li>' +
+        '<li>Why Diagnostics is Important</li>' +
+        '<li>The Four Steps of Diagnostics</li>' +
+        '<li>Common Symptoms and Causes</li>' +
+        '<li>Diagnostic Tools</li>' +
+        '<li>Safety Guidelines</li>' +
+        '</ul>' +
+        '<h3>2. ACTIVITY</h3>' +
+        '<ul>' +
+        '<li>Part A — Identify the Symptom (10 Items)</li>' +
+        '<li>Part B — Match Symptom to Cause (5 Items)</li>' +
+        '<li>Part C — What Would You Do? (5 Items)</li>' +
+        '</ul>' +
+        '<h3>3. ASSESSMENTS</h3>' +
+        '<ul>' +
+        '<li>Multiple Choice — 5 Items</li>' +
+        '<li>True or False — 5 Items</li>' +
+        '<li>Short Answer — 2 Items</li>' +
+        '</ul>' +
+        '<h3>4. ENRICHMENT ACTIVITIES</h3>' +
+        '<ul>' +
+        '<li>Home Observation Task</li>' +
+        '<li>Reflection Writing</li>' +
+        '</ul>' +
+        '<h3>5. ABOUT US</h3>' +
+        '<p>Meet the developers of this learning module.</p>';
+}
+
+function showInfo() {
+    document.getElementById("page").innerHTML =
+        '<h2>INFORMATION</h2>' +
+        '<h3>What is Diagnostics?</h3>' +
+        '<p><strong>Diagnostics</strong> is finding the exact cause of a problem before repairing. Rule: Diagnose first, then repair. Do not guess — investigate!</p>' +
+        '<h3>Why is Diagnostics Important?</h3>' +
+        '<p><strong>It saves money.</strong> You only buy what you really need.</p>' +
+        '<p><strong>It saves time.</strong> Know the problem first, fix it once.</p>' +
+        '<p><strong>It prevents damage.</strong> Catch small problems early.</p>' +
+        '<p><strong>It keeps you safe.</strong> Find hazards before they cause accidents.</p>' +
+        '<h3>The Four Steps of Diagnostics</h3>' +
+        '<p><strong>Step 1 — Define the Problem.</strong> Describe exactly what is happening.</p>' +
+        '<p><strong>Step 2 — Gather Information.</strong> Check the manual, look for signs, ask questions.</p>' +
+        '<p><strong>Step 3 — Isolate the Cause.</strong> Check one thing at a time until you find it.</p>' +
+        '<p><strong>Step 4 — Identify the Solution.</strong> Plan your repair. Ask someone if unsure.</p>' +
+        '<h3>Common Symptoms and Causes</h3>' +
+        '<p><strong>No Power</strong> — Check plug, cord, switch, outlet, fuse.</p>' +
+        '<p><strong>Intermittent Operation</strong> — Works sometimes. Check loose connections, overheating.</p>' +
+        '<p><strong>Strange Noise</strong> — Grinding or squeaking. Check lubrication, loose parts.</p>' +
+        '<p><strong>Overheating</strong> — Too hot. Check air vents, usage time, load.</p>' +
+        '<h3>Safety Guidelines</h3>' +
+        '<ul>' +
+        '<li>Unplug before checking — unless testing is needed.</li>' +
+        '<li>Never touch electrical parts with wet hands.</li>' +
+        '<li>Smoke or burning smell? Turn off and unplug immediately.</li>' +
+        '<li>Do not force anything open.</li>' +
+        '<li>If you cannot find the problem — ask someone who knows. Do not guess!</li>' +
+        '</ul>';
+}
+
+function showActivity() {
+    document.getElementById("page").innerHTML =
+        '<h2>ACTIVITY</h2>' +
+        '<h3>Part A — Identify the Symptom (10 Items)</h3>' +
+        '<p>Choose from: No Power / Intermittent Operation / Strange Noise / Overheating / Flickering</p>' +
+        '<p>1. Fan won\'t start → __________</p>' +
+        '<p>2. Works then stops → __________</p>' +
+        '<p>3. Loud grinding sound → __________</p>' +
+        '<p>4. Too hot to touch → __________</p>' +
+        '<p>5. Blinks when cord moves → __________</p>' +
+        '<p>6. No reaction at all → __________</p>' +
+        '<p>7. Shakes loudly → __________</p>' +
+        '<p>8. Works morning, stops afternoon → __________</p>' +
+        '<p>9. Hot even when not in use → __________</p>' +
+        '<p>10. Crackling sound → __________</p>' +
+        '<h3>Part B — Match the Symptom to the Cause (5 Items)</h3>' +
+        '<p>1. No power → Not plugged in</p>' +
+        '<p>2. Works when wiggled → Loose connection</p>' +
+        '<p>3. Squeaks → Needs lubrication</p>' +
+        '<p>4. Hot → Blocked air vent</p>' +
+        '<p>5. Dies fast → Weak battery</p>' +
+        '<h3>Part C — What Would You Do? (5 Items)</h3>' +
+        '<p>1. Smell burning → Turn off and unplug immediately</p>' +
+        '<p>2. Exposed wires → Do not touch — tell an adult</p>' +
+        '<p>3. Cannot find problem → Ask someone who knows</p>' +
+        '<p>4. Very loud unusual noise → Stop using it</p>' +
+        '<p>5. Water near outlet → Stay away — tell an adult</p>';
+}
+
+function showAssess() {
+    document.getElementById("page").innerHTML =
+        '<h2>ASSESSMENTS</h2>' +
+        '<h3>Part A — Multiple Choice (5 Items)</h3>' +
+        '<p>1. What is Step 1 of diagnostics?</p>' +
+        '<p>A. Replace parts &nbsp;&nbsp; B. Define the problem &nbsp;&nbsp; C. Guess the cause</p>' +
+        '<p>2. Why should you NOT guess the problem?</p>' +
+        '<p>A. It saves money &nbsp;&nbsp; B. It can damage equipment &nbsp;&nbsp; C. It is faster</p>' +
+        '<p>3. What should you do first if you smell burning?</p>' +
+        '<p>A. Keep using it &nbsp;&nbsp; B. Turn off and unplug &nbsp;&nbsp; C. Pour water on it</p>' +
+        '<p>4. What does intermittent operation mean?</p>' +
+        '<p>A. Never works &nbsp;&nbsp; B. Works sometimes, then stops &nbsp;&nbsp; C. Makes noise</p>' +
+        '<p>5. What is the correct order of the four steps?</p>' +
+        '<p>A. Define → Gather → Isolate → Identify</p>' +
+        '<p>B. Gather → Define → Identify → Isolate</p>' +
+        '<p>C. Isolate → Define → Gather → Identify</p>' +
+        '<h3>Part B — True or False</h3>' +
+        '<p>1. Diagnose first before repairing. ______</p>' +
+        '<p>2. Check if plugged in first. ______</p>' +
+        '<p>3. Overheating is normal — ignore it. ______</p>' +
+        '<p>4. Ask for help if unsure. ______</p>' +
+        '<p>5. Wet hands are okay when checking electricity. ______</p>' +
+        '<h3>Part C — Short Answer</h3>' +
+        '<p>1. What does diagnostics mean in your own words?</p>' +
+        '<p>________________________________________________________________________</p>' +
+        '<p>2. Give two safety rules when checking equipment.</p>' +
+        '<p>________________________________________________________________________</p>';
+}
+
+function showEnrich() {
+    document.getElementById("page").innerHTML =
+        '<h2>ENRICHMENT ACTIVITIES</h2>' +
+        '<h3>Home Observation Task</h3>' +
+        '<p>With the help of an adult family member, look at three appliances or tools in your home. Check each one. Do you see any symptoms? Write them down.</p>' +
+        '<p>Item 1: ___________________ &nbsp;&nbsp; Condition: ___________________</p>' +
+        '<p>Item 2: ___________________ &nbsp;&nbsp; Condition: ___________________</p>' +
+        '<p>Item 3: ___________________ &nbsp;&nbsp; Condition: ___________________</p>' +
+        '<h3>Reflection</h3>' +
+        '<p>Write three sentences about why it is important to diagnose problems before trying to fix them.</p>' +
+        '<p>________________________________________________________________________</p>' +
+        '<p>________________________________________________________________________</p>' +
+        '<p>________________________________________________________________________</p>';
+}
+
+function showAbout() {
+    document.getElementById("page").innerHTML =
+        '<h2>ABOUT US</h2>' +
+        '<h3>Developers</h3>' +
+        '<p><strong><a href="https://www.facebook.com/share/1A431UWf8a/"</a>Jeffrey V. Reformado</strong></p>' +
+        '<p><strong><a href="https://www.facebook.com/jamito.jerson.renz?mibextid=ZbWKwL"</a>Jerson Renz D. Jamito</strong></p>' +
+        '<h3>About This Project</h3>' +
+        '<p>This learning website was created as a project for Grade 8 TLE — Industrial Arts Services at Santa Domingo Integrated High School. We hope this material helps you understand Simple Diagnostics and Troubleshooting better. Happy learning!</p>';
+}
+
+function showPerf() {
+    document.getElementById("page").innerHTML =
+        '<h2>Performance Standard</h2>' +
+        '<p>The learners shall be able to perform simple diagnostics and troubleshooting in industrial arts services safely and accurately following standard procedures.</p>';
+}
+
+function showContentStd() {
+    document.getElementById("page").innerHTML =
+        '<h2>Content Standard</h2>' +
+        '<p>The learners demonstrate an understanding of the concepts, underlying principles, and processes of performing simple diagnostics and troubleshooting in industrial arts services.</p>';
+}
+
+function showComp() {
+    document.getElementById("page").innerHTML =
+        '<h2>Learning Competencies</h2>' +
+        '<p>1. Explain the importance of proper diagnostics.</p>' +
+        '<p>2. Follow the steps in diagnosing equipment problems.</p>' +
+        '<p>3. Identify common symptoms and their causes.</p>' +
+        '<p>4. Observe safety precautions.</p>' +
+        '<p>5. Perform simple troubleshooting tasks.</p>';
+}
+
+function showRef() {
+    document.getElementById("page").innerHTML =
+        '<h2>References</h2>' +
+        '<p>• Department of Education — TLE Grade 8 Learning Modules</p>' +
+        '<p>• MATATAG Curriculum — Industrial Arts Services</p>' +
+        '<p>• K to 12 Basic Education Curriculum — Technology and Livelihood Education</p>' +
+        '<p>• Technical Education and Skills Development Authority (TESDA) Training Regulations</p>';
+}
+</script>
+
